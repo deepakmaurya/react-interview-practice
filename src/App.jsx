@@ -3,11 +3,17 @@ import Home from './pages/Home';
 import Counter from './pages/Counter';
 import UseMemo from './pages/UseMemo';
 import UseCallback from './pages/UseCallback';
+import UseContext from './pages/UseContext';
+import UseRef from './pages/UseRef';
+import InfiniteScroll from './pages/InfiniteScroll';
 import Header from './layout/Header';
+import { ThemeProvider } from './context/ThemeContext';
+import { ThemeToggle } from './components/ThemeToggle';
 
-function HeaderLayout() {
+function AppLayout() {
   return (
     <>
+      <ThemeToggle />
       <Header />
       <Outlet />
     </>
@@ -16,16 +22,21 @@ function HeaderLayout() {
 
 function App() {
   return (
-    <BrowserRouter>
-      <Routes>
-        <Route path="/" element={<Home/>} />
-        <Route element={<HeaderLayout />}>
-          <Route path="/counter" element={<Counter/>} />
-          <Route path="/use-memo" element={<UseMemo/>} />
-          <Route path="/use-callback" element={<UseCallback/>} />
-        </Route>
-      </Routes>
-    </BrowserRouter>
+    <ThemeProvider defaultTheme="light">
+      <BrowserRouter>
+        <Routes>
+          <Route element={<AppLayout />}>
+            <Route path="/" element={<Home/>} />
+            <Route path="/counter" element={<Counter/>} />
+            <Route path="/use-memo" element={<UseMemo/>} />
+            <Route path="/use-callback" element={<UseCallback/>} />
+            <Route path="/use-context" element={<UseContext/>} />
+            <Route path="/use-ref" element={<UseRef/>} />
+            <Route path="/infinite-scroll" element={<InfiniteScroll/>} />
+          </Route>
+        </Routes>
+      </BrowserRouter>
+    </ThemeProvider>
   );
 }
 
