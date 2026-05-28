@@ -7,7 +7,8 @@ function Home() {
         {title: 'useCallback Hook', path: '/use-callback'},
         {title: 'useContext Hook', path: '/use-context'},
         {title: 'useRef Hook', path: '/use-ref'},
-        {title: 'React.memo for component', path: '/react-memo'},
+        {title: 'Infinite Scroll', path: '/infinite-scroll'},
+        // {title: 'React.memo for component', path: '/react-memo'},
         
     ];
     return (
