@@ -8,6 +8,7 @@ function Home() {
         {title: 'useContext Hook', path: '/use-context'},
         {title: 'useRef Hook', path: '/use-ref'},
         {title: 'Infinite Scroll', path: '/infinite-scroll'},
+        {title: 'Debounce Search', path: '/debounce-search'},
         // {title: 'React.memo for component', path: '/react-memo'},
         
     ];

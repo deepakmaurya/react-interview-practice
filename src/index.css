@@ -134,3 +134,35 @@ code {
   place-items: center;
   color: var(--text-h);
 }
+
+.debounce-search-page {
+  width: min(720px, calc(100% - 32px));
+  margin: 0 auto 48px;
+  text-align: left;
+}
+
+.debounce-search-page input {
+  width: 100%;
+  box-sizing: border-box;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 12px 14px;
+  margin-bottom: 16px;
+  font: inherit;
+  color: var(--text-h);
+  background: var(--bg);
+}
+
+.search-results {
+  display: grid;
+  gap: 8px;
+  margin-top: 16px;
+}
+
+.search-result-item {
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 12px 14px;
+  color: var(--text-h);
+  background: var(--social-bg);
+}

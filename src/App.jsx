@@ -6,6 +6,7 @@ import UseCallback from './pages/UseCallback';
 import UseContext from './pages/UseContext';
 import UseRef from './pages/UseRef';
 import InfiniteScroll from './pages/InfiniteScroll';
+import DebounceSearch from './pages/DebounceSearch';
 import Header from './layout/Header';
 import { ThemeProvider } from './context/ThemeContext';
 import { ThemeToggle } from './components/ThemeToggle';
@@ -33,6 +34,7 @@ function App() {
             <Route path="/use-context" element={<UseContext/>} />
             <Route path="/use-ref" element={<UseRef/>} />
             <Route path="/infinite-scroll" element={<InfiniteScroll/>} />
+            <Route path="/debounce-search" element={<DebounceSearch/>} />
           </Route>
         </Routes>
       </BrowserRouter>
