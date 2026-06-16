@@ -166,3 +166,99 @@ code {
   color: var(--text-h);
   background: var(--social-bg);
 }
+
+.multi-step-page {
+  width: min(720px, calc(100% - 32px));
+  margin: 0 auto 48px;
+  text-align: left;
+}
+
+.step-indicator {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 20px;
+}
+
+.step-dot {
+  width: 36px;
+  height: 36px;
+  display: grid;
+  place-items: center;
+  border: 1px solid var(--border);
+  border-radius: 50%;
+  color: var(--text-h);
+  background: var(--bg);
+}
+
+.step-dot.active {
+  border-color: var(--accent-border);
+  background: var(--accent-bg);
+}
+
+.multi-step-form,
+.form-preview {
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 20px;
+  background: var(--social-bg);
+}
+
+.form-step {
+  display: grid;
+  gap: 16px;
+}
+
+.form-step label {
+  display: grid;
+  gap: 6px;
+  color: var(--text-h);
+}
+
+.form-step input,
+.form-step select,
+.form-step textarea {
+  width: 100%;
+  box-sizing: border-box;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 12px 14px;
+  font: inherit;
+  color: var(--text-h);
+  background: var(--bg);
+}
+
+.form-step textarea {
+  resize: vertical;
+}
+
+.form-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 8px;
+  margin-top: 20px;
+}
+
+.form-actions button {
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 10px 14px;
+  font: inherit;
+  color: var(--text-h);
+  background: var(--bg);
+  cursor: pointer;
+}
+
+.form-actions button:disabled {
+  cursor: not-allowed;
+  opacity: 0.5;
+}
+
+.form-preview {
+  margin-top: 16px;
+}
+
+.form-preview pre {
+  overflow: auto;
+  margin: 0;
+  color: var(--text-h);
+}

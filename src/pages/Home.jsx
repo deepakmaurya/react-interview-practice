@@ -9,6 +9,7 @@ function Home() {
         {title: 'useRef Hook', path: '/use-ref'},
         {title: 'Infinite Scroll', path: '/infinite-scroll'},
         {title: 'Debounce Search', path: '/debounce-search'},
+        {title: 'Multi-Step Form', path: '/multi-step-form'},
         // {title: 'React.memo for component', path: '/react-memo'},
         
     ];

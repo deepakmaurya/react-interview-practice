@@ -7,6 +7,7 @@ import UseContext from './pages/UseContext';
 import UseRef from './pages/UseRef';
 import InfiniteScroll from './pages/InfiniteScroll';
 import DebounceSearch from './pages/DebounceSearch';
+import MultiStepForm from './pages/MultiStepForm';
 import Header from './layout/Header';
 import { ThemeProvider } from './context/ThemeContext';
 import { ThemeToggle } from './components/ThemeToggle';
@@ -35,6 +36,7 @@ function App() {
             <Route path="/use-ref" element={<UseRef/>} />
             <Route path="/infinite-scroll" element={<InfiniteScroll/>} />
             <Route path="/debounce-search" element={<DebounceSearch/>} />
+            <Route path="/multi-step-form" element={<MultiStepForm/>} />
           </Route>
         </Routes>
       </BrowserRouter>
